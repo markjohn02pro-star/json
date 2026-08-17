@@ -1,0 +1,239 @@
+
+[
+{
+
+"empid": "1006",
+"username": "mark",
+"email": "mark@gamil.com",
+"phone": "3457678907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Karachi"
+},
+"shift": "morning",
+"designation": "frornfend developer",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "1007",
+"username": "saqib",
+"email": "saqib@gamil.com",
+"phone": "45678432789",
+"adress": {
+    "country": "Pakistan",
+    "city": "Karachi"
+},
+"shift": "night",
+"designation": "backend developer",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "1007",
+"username": "addi",
+"email": "addi@gamil.com",
+"phone": "78907658907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Karachi"
+},
+"shift": "evening",
+"designation": "full strak developer",
+"company": "GameHubsolution"
+},
+
+
+
+{
+
+"empid": "1008",
+"username": "joshua",
+"email": "joshua@gamil.com",
+"phone": "3787678907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Karachi"
+},
+"shift": "morning",
+"designation": "frontend developer",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10089",
+"username": "ivan",
+"email": "ivan@gamil.com",
+"phone": "37234678907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Karachi"
+},
+"shift": "morning",
+"designation": "frontend game developer",
+"company": "GameHubsolution"
+},
+
+
+{
+
+"empid": "10090",
+"username": "yashwa",
+"email": "yashwa@gamil.com",
+"phone": "3787674907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Islamabad"
+},
+"shift": "morning",
+"designation": "motion developer",
+"company": "animeHub"
+},
+
+{
+
+"empid": "1008",
+"username": "suzanna",
+"email": "suzanna@gamil.com",
+"phone": "37879078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Islamabad"
+},
+"shift": "morning",
+"designation": "deawing  artist",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10009",
+"username": "babar",
+"email": "babar@gamil.com",
+"phone": "37878078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Islamabad"
+},
+"shift": "morning",
+"designation": "deawing  colour maker",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10087",
+"username": "komal",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Islamabad"
+},
+"shift": "morning",
+"designation": "marketing",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10088",
+"username": "goku",
+"email": "goku@gamil.com",
+"phone": "37878788907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Islamabad"
+},
+"shift": "morning",
+"designation": "HR",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10067",
+"username": "vegta",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Lohore"
+},
+"shift": "night",
+"designation": "mangner",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10067",
+"username": "vegta",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Lohore"
+},
+"shift": "night",
+"designation": "mangner",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10067",
+"username": "vegta",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Lohore"
+},
+"shift": "night",
+"designation": "mangner",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10067",
+"username": "vegta",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Lohore"
+},
+"shift": "night",
+"designation": "mangner",
+"company": "GameHubsolution"
+},
+
+{
+
+"empid": "10067",
+"username": "vegta",
+"email": "komal@gamil.com",
+"phone": "378787078907",
+"adress": {
+    "country": "Pakistan",
+    "city": "Lohore"
+},
+"shift": "night",
+"designation": "sub mangner",
+"company": "GameHubsolution"
+},
+
+
+[
+    
+
+
+
+]
+]
+
